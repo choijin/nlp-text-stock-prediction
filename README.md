@@ -1,7 +1,7 @@
 # NLP_Text_Stock_Prediction
 
 ## Predicting Stock Price Movements Using Daily News
-Click [HERE](https://github.com/choijin/NLP_Text_Stock_Prediction) to see the full and detailed script
+Click [HERE](https://github.com/choijin/nlp-text-stock-prediction) to see the full and detailed script
 
 ## Introduction
 This was a group project in my NLP class exploring the effectiveness of LSTM networks and BERT embeddings in forecasting next-day stock price movements. We developed a baseline LSTM model using historical stock data and an advanced model combining LSTM and BERT embedding, which leverages daily news headlines. Our findings show a significant improvement in predictive power with the final model, evidenced by increases in the AUC scores. 
